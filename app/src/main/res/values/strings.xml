@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">currency converter app</string>
+    <string-array name="currency_array">
+        <item>USD</item>
+        <item>GHS</item>
+        <item>EUR</item>
+        <item>GBP</item>
+    </string-array>
+</resources>
